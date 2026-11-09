@@ -1,4 +1,5 @@
-load("//build/bazel/rules:iml.bzl", "iml_module")
+load("@build_conf//rules:iml.bzl", "iml_module")
+load("@rules_java//java:defs.bzl", "java_library")
 
 # managed by go/iml_to_build
 iml_module(
